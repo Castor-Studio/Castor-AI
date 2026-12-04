@@ -51,7 +51,8 @@ htmlcov/
 Thumbs.db
 desktop.ini
 
-# Model weights
+# Model weights & local test videos
 *.pt
+*.mp4
 
 ai_analysis_pb2.py

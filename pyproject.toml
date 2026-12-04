@@ -6,6 +6,7 @@ dependencies = [
     "castostudio-ai-core",
     "castostudio-ai-server",
     "castostudio-ai-podcast",
+    "castostudio-ai-paintball",
     "ultralytics>=8.3.0",
     "opencv-python>=4.10.0",
     "mss>=10.2.0",
@@ -18,6 +19,7 @@ members = [
   "server",
   "packages/football",
   "packages/podcast",
+  "packages/paintball",
 ]
 
 [tool.uv.sources]
@@ -25,6 +27,7 @@ castostudio-ai-core = { workspace = true }
 castostudio-ai-server = { workspace = true }
 castostudio-ai-football = { workspace = true }
 castostudio-ai-podcast = { workspace = true }
+castostudio-ai-paintball = { workspace = true }
 
 [dependency-groups]
 dev = [
